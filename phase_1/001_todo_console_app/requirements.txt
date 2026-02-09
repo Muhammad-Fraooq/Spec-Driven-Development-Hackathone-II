@@ -1,0 +1,5 @@
+# Runtime dependencies
+# (Currently no external runtime dependencies - using only standard library)
+
+# Development/testing dependencies
+pytest>=7.0.0

@@ -1,0 +1,35 @@
+{
+  "tasks": {
+    "2": {
+      "id": 2,
+      "title": "Updated Second Task",
+      "description": "Another persistent task",
+      "status": true
+    },
+    "3": {
+      "id": 3,
+      "title": "Test Task",
+      "description": "Test Description",
+      "status": false
+    },
+    "4": {
+      "id": 4,
+      "title": "Test Task",
+      "description": "",
+      "status": false
+    },
+    "5": {
+      "id": 5,
+      "title": "Final Test Task",
+      "description": "This is a final test",
+      "status": false
+    },
+    "6": {
+      "id": 6,
+      "title": "Final Test Task",
+      "description": "Testing the completed application",
+      "status": false
+    }
+  },
+  "next_id": 7
+}
